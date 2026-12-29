@@ -1,6 +1,6 @@
 # Clawd's endless adventure
 
-**Watch it here: https://fugaiii.github.io/clawd-endless-adventure/**
+**Watch it here: https://krumvy.github.io/clawd-endless-adventure/**
 
 A cozy, endless pixel-art walk. Clawd strolls along a road, and every visit rolls a new world.
 The seasons follow your calendar, north or south: snow in winter, blossoms, rain and puddles in spring, a beach and a very deep forest in summer.
@@ -25,4 +25,4 @@ Add `#any-name` to the address to visit that exact world.
 
 Full notices are in [CREDITS.txt](CREDITS.txt). Unofficial fan art: Clawd, Claude and Claude Code belong to Anthropic.
 
-Made by fugaiii with Claude Code
+Made by krumvy with Claude Code

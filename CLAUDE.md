@@ -3,8 +3,8 @@
 A cozy, endless pixel-art walk. Clawd (the orange Claude Code mascot) strolls along a road and you watch, mostly while studying.
 Winter, spring and summer are finished. **Next up: autumn, and a few more summer places** (see "What's next"). Read `docs/history.md` for the full story, every bug and every request.
 
-- **Live:** https://fugaiii.github.io/clawd-endless-adventure/ (GitHub Pages, deploys from `main`, about a minute after a push)
-- **Repo:** fugaiii/clawd-endless-adventure. The owner asked for pushes straight to `main`.
+- **Live:** https://krumvy.github.io/clawd-endless-adventure/ (GitHub Pages, deploys from `main`, about a minute after a push)
+- **Repo:** krumvy/clawd-endless-adventure. The owner asked for pushes straight to `main`.
 - **Second copy:** a public claude.ai artifact titled "Clawd's endless adventure", owned by the same person. Find it by title in their artifact list. Both copies get every update (see "Shipping").
 
 ## The idea
@@ -96,7 +96,7 @@ Claude can't hear audio: measure what can be measured and say so.
 ## Shipping
 1. Commit and push to `main`, wait for Pages, then compare the live files.
 2. Update the artifact with the same files (`index.html`, `CREDITS.txt`, `js/`, `sfx/`, `music/`, `font/`). It declares one capability, `sample` with web search, for the live bitcoin sign. Only changed files need sending. On GitHub Pages the price comes from Coinbase instead.
-3. No model names in commits. The README's last line stays "Made by fugaiii with Claude Code".
+3. No model names in commits. The README's last line stays "Made by krumvy with Claude Code".
 4. This repo is public: nothing private in it.
 
 ## Seasons (winter, spring and summer are finished)
